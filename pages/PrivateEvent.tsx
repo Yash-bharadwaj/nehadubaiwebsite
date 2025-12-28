@@ -179,14 +179,22 @@ const PrivateEvent: React.FC = () => {
 
         <SectionWrapper className="relative z-10 py-16 md:py-20">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12">
-            {['200+', '150+', '100+', '50+'].map((value, idx) => (
+            {[
+              { value: '200+', label: 'Events Hosted' },
+              { value: '150+', label: 'Happy Clients' },
+              { value: '100+', label: 'Celebrations' },
+              { value: '50+', label: 'Special Moments' }
+            ].map((stat, idx) => (
               <div
                 key={idx}
                 className="text-center"
               >
-                <span className="text-5xl md:text-6xl lg:text-7xl font-serif font-bold text-white">
-                  {value}
+                <span className="text-5xl md:text-6xl lg:text-7xl font-serif font-bold text-white block mb-2">
+                  {stat.value}
                 </span>
+                <p className="text-amber-100 dark:text-amber-200 text-sm md:text-base font-medium uppercase tracking-wider">
+                  {stat.label}
+                </p>
               </div>
             ))}
           </div>
