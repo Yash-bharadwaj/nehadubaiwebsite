@@ -95,8 +95,8 @@ const Hero: React.FC = () => {
           </div>
           
           <p className="text-lg md:text-xl text-brand-charcoal dark:text-stone-300 max-w-lg leading-relaxed mx-auto lg:mx-0 transition-colors font-medium relative z-10">
-            With elegance, energy, and expertise, I bring your vision to life. 
-            , your trusted emcee for events that leave a lasting impression.
+            With elegance, energy and expertise, I bring your vision to life. 
+            Your trusted emcee for events that leave a lasting impression.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-4">
