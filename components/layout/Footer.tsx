@@ -83,7 +83,7 @@ const Footer: React.FC = () => {
               </span>
               <span className="font-bold text-stone-300 dark:text-stone-300 whitespace-nowrap text-[10px] sm:text-xs">by</span>
               <a 
-                href="https://linktr.ee/yashwanthbharadwaj" 
+                href="https://yashwanthbharadwaj.com"
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="font-semibold text-gold-500 dark:text-gold-400 hover:text-gold-600 dark:hover:text-gold-300 transition-colors duration-300 hover:underline underline-offset-4 whitespace-nowrap text-[10px] sm:text-xs"
