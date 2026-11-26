@@ -8,9 +8,10 @@ import video2 from '../weddingVideos/weddings-2.mp4';
 import video3 from '../weddingVideos/weddings-3.mp4';
 import video4 from '../weddingVideos/weddings-4.mp4';
 import video5 from '../weddingVideos/weddings-5.mp4';
+import video6 from '../weddingVideos/weddings-6.mp4';
 
 const videoSources = [
-  video1, video2, video3, video4, video5
+  video1, video2, video3, video4, video5, video6
 ];
 
 const categories = ['Wedding', 'Ceremony', 'Reception', 'Celebration', 'Sangeet'];

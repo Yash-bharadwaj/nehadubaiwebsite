@@ -8,9 +8,11 @@ import video2 from '../corperateVidoes/corporate-2.mp4';
 import video3 from '../corperateVidoes/corporate-3.mp4';
 import video4 from '../corperateVidoes/corporate-4.mp4';
 import video5 from '../corperateVidoes/corporate-5.mp4';
+import video6 from '../corperateVidoes/corporate-6.mp4';
+import video7 from '../corperateVidoes/corporate-7.mp4';
 
 const videoSources = [
-  video1, video2, video3, video4, video5
+  video1, video2, video3, video4, video5, video6, video7
 ];
 
 const categories = ['Corporate', 'Awards', 'Conferences', 'Team Building', 'Events'];

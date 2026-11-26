@@ -8,9 +8,12 @@ import video2 from '../communityVideos/communityEvent-2.mp4';
 import video3 from '../communityVideos/communityEvent-3.mp4';
 import video4 from '../communityVideos/communityEvent-4.mp4';
 import video5 from '../communityVideos/communityEvent-5.mp4';
+import video6 from '../communityVideos/communityEvent-6.mp4';
+import video7 from '../communityVideos/communityEvent-7.mp4';
+import video8 from '../communityVideos/communityEvent-8.mp4';
 
 const videoSources = [
-  video1, video2, video3, video4, video5
+  video1, video2, video3, video4, video5, video6, video7, video8
 ];
 
 const categories = ['Community', 'Festival', 'Gathering', 'Celebration', 'Event'];

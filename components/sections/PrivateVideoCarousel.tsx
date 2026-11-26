@@ -8,9 +8,10 @@ import video2 from '../privatevidoes/privateEvent-2.mp4';
 import video3 from '../privatevidoes/privateEvent-3.mp4';
 import video4 from '../privatevidoes/privateEvent-4.mp4';
 import video5 from '../privatevidoes/privateEvent-5.mp4';
+import video6 from '../privatevidoes/privateEvent-6.mp4';
 
 const videoSources = [
-  video1, video2, video3, video4, video5
+  video1, video2, video3, video4, video5, video6
 ];
 
 const categories = ['Private Event', 'Celebration', 'Gathering', 'Special Occasion', 'Intimate'];
